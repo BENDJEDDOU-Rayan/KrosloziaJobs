@@ -1,0 +1,7 @@
+name: KrosloziaJobs
+version: 1.0
+author: MamadouTango
+main: me.mamadoutango.krosloziajobs.KrosloziaJobs
+commands:
+  jobs:
+    description: Ouvrir le menu des métiers.
